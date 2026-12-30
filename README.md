@@ -1,19 +1,31 @@
-# Enc0re Cyber Toolkit
+# Enc0re Cyber Toolkit: Free Cybersecurity Checklists, Hardening Scripts & CompTIA Security+ SY0-801 Study Labs
 
 **Free, open-source cybersecurity checklists, read-only audit scripts, and CompTIA study labs from Enc0re Digital.**
 
 **100% Disabled Combat Veteran-Owned • Veteran-Made**
 
-This toolkit is built for small businesses, IT generalists, and people studying for CompTIA certifications. Every item is meant to be useful on its own: practical steps, a way to verify each step, and no paid service required. The scripts only read and report. They never change your system or DNS.
+This toolkit is built for small businesses, IT generalists, SOC analyst beginners, and people studying for CompTIA certifications. Every item is meant to be useful on its own: practical steps, a way to verify each step, and no paid service required. The scripts only read and report. They never change your system or DNS.
 
-> Start here for free:
-> - Business owners: [Free Small Business Security Self-Assessment](https://digital.enc0re.org/b/MbSiY)
-> - CompTIA learners: [FREE CompTIA Security+ SY0-801 Domain & PBQ Quick Checklist (1-Page Printable)](https://digital.enc0re.org/b/2VOAm)
+## Featured Guides & Study Packs
+
+Start with the free Security+ checklist, then go deeper with the full-length guides.
+
+| Guide | Price | Link |
+|---|---|---|
+| **FREE** CompTIA Security+ SY0-801 Domain & PBQ Quick Checklist (1-Page Printable) | Free | [Get the free SY0-801 checklist](https://digital.enc0re.org/b/2VOAm?utm_source=github&utm_medium=readme) |
+| CompTIA Security+ SY0-801 Study Guide (all five exam domains, 6-week study schedule) | $14.00 | [View the SY0-801 Study Guide](https://digital.enc0re.org/b/VWs7T?utm_source=github&utm_medium=readme) |
+| CompTIA Security+ (SY0-801) Practice Exam Pack (24 original questions + 3 PBQ scenarios) | $12.00 | [View the SY0-801 Practice Exam Pack](https://digital.enc0re.org/b/YNvmc?utm_source=github&utm_medium=readme) |
+| ISO 27001:2022 ISMS Starter Kit & Statement of Applicability Template (PDF, Word, Excel) | $49.00 | [View the ISO 27001 Starter Kit](https://digital.enc0re.org/b/ho4rS?utm_source=github&utm_medium=readme) |
+
+*Not affiliated with CompTIA. Practice questions are original study material, not exam dumps.*
+
+Also free for business owners: [Free Small Business Security Self-Assessment](https://digital.enc0re.org/b/MbSiY?utm_source=github&utm_medium=readme)
 
 ---
 
 ## Table of contents
 
+- [Featured Guides & Study Packs](#featured-guides--study-packs)
 - [Checklists](#checklists)
 - [Hardening scripts](#hardening-scripts)
 - [CompTIA study labs](#comptia-study-labs)
@@ -59,22 +71,22 @@ All guides are on the Enc0re Digital store: **https://digital.enc0re.org**
 
 | Guide | Link |
 |---|---|
-| FREE CompTIA Security+ SY0-801 Domain & PBQ Quick Checklist (1-Page Printable) | https://digital.enc0re.org/b/2VOAm |
-| Free Monthly Patch Day Checklist | https://digital.enc0re.org/b/ZNgu8 |
-| Free "Top 10 Settings to Change Today" Checklist | https://digital.enc0re.org/b/U5xKu |
-| Free Small Business Security Self-Assessment | https://digital.enc0re.org/b/MbSiY |
-| Free MCP & AI Tool Permissions Safety Card | https://digital.enc0re.org/b/N2d8W |
+| FREE CompTIA Security+ SY0-801 Domain & PBQ Quick Checklist (1-Page Printable) | [digital.enc0re.org/b/2VOAm](https://digital.enc0re.org/b/2VOAm?utm_source=github&utm_medium=readme) |
+| Free Monthly Patch Day Checklist | [digital.enc0re.org/b/ZNgu8](https://digital.enc0re.org/b/ZNgu8?utm_source=github&utm_medium=readme) |
+| Free "Top 10 Settings to Change Today" Checklist | [digital.enc0re.org/b/U5xKu](https://digital.enc0re.org/b/U5xKu?utm_source=github&utm_medium=readme) |
+| Free Small Business Security Self-Assessment | [digital.enc0re.org/b/MbSiY](https://digital.enc0re.org/b/MbSiY?utm_source=github&utm_medium=readme) |
+| Free MCP & AI Tool Permissions Safety Card | [digital.enc0re.org/b/N2d8W](https://digital.enc0re.org/b/N2d8W?utm_source=github&utm_medium=readme) |
 
 ### Full-length guides
 
 | Guide | Link |
 |---|---|
-| CompTIA Security+ SY0-801 Study Guide | https://digital.enc0re.org/b/VWs7T |
-| CompTIA Security+ (SY0-801) Practice Exam Pack | https://digital.enc0re.org/b/YNvmc |
-| CompTIA A+ V15 (220-1201 & 220-1202) Complete Core 1 & Core 2 Study Pack | https://digital.enc0re.org/b/ymE21 |
-| Small Business Network, Firewall & Endpoint Hardening Guide | https://digital.enc0re.org/b/V0qJE |
-| Business: MCP, Tool-Use & Autonomous AI Agent Guardrails Kit (Team License) | https://digital.enc0re.org/b/4UmfX |
-| Business: ISO 27001:2022 ISMS Starter Kit & Statement of Applicability Template | https://digital.enc0re.org/b/ho4rS |
+| CompTIA Security+ SY0-801 Study Guide | [digital.enc0re.org/b/VWs7T](https://digital.enc0re.org/b/VWs7T?utm_source=github&utm_medium=readme) |
+| CompTIA Security+ (SY0-801) Practice Exam Pack | [digital.enc0re.org/b/YNvmc](https://digital.enc0re.org/b/YNvmc?utm_source=github&utm_medium=readme) |
+| CompTIA A+ V15 (220-1201 & 220-1202) Complete Core 1 & Core 2 Study Pack | [digital.enc0re.org/b/ymE21](https://digital.enc0re.org/b/ymE21?utm_source=github&utm_medium=readme) |
+| Small Business Network, Firewall & Endpoint Hardening Guide | [digital.enc0re.org/b/V0qJE](https://digital.enc0re.org/b/V0qJE?utm_source=github&utm_medium=readme) |
+| Business: MCP, Tool-Use & Autonomous AI Agent Guardrails Kit (Team License) | [digital.enc0re.org/b/4UmfX](https://digital.enc0re.org/b/4UmfX?utm_source=github&utm_medium=readme) |
+| Business: ISO 27001:2022 ISMS Starter Kit & Statement of Applicability Template | [digital.enc0re.org/b/ho4rS](https://digital.enc0re.org/b/ho4rS?utm_source=github&utm_medium=readme) |
 
 ## Safety and privacy
 
