@@ -1,0 +1,45 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.env
+secrets/
+*.secret
+credentials
+credentials.*
+.netrc
+
+# Private keys and certificates
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+id_ecdsa
+id_ecdsa.*
+*.ppk
+
+# Tokens and cloud credentials
+*.token
+.aws/
+.azure/
+.gcloud/
+service-account*.json
+
+# Local audit output (may contain host details)
+audit-output/
+*.audit.log
+reports/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
