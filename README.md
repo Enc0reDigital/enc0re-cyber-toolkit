@@ -4,6 +4,8 @@
 
 **100% Disabled Combat Veteran-Owned • Veteran-Made**
 
+[About Enc0re Digital](https://enc0redigital.github.io/enc0re-cyber-toolkit/)
+
 This toolkit is built for small businesses, IT generalists, SOC analyst beginners, and people studying for CompTIA certifications. Every item is meant to be useful on its own: practical steps, a way to verify each step, and no paid service required. The scripts only read and report. They never change your system or DNS.
 
 ## Featured Guides & Study Packs
