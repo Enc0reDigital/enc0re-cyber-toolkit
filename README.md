@@ -101,6 +101,8 @@ These free tools cover the basics. When you want the full walkthrough, these pai
 - [ISO 27001:2022 ISMS Starter Kit & Statement of Applicability Template](https://digital.enc0re.org/b/ho4rS?utm_source=github&utm_medium=readme&utm_campaign=toolkit), $49. Plain-English ISMS starter docs in PDF, Word and Excel.
 - [Bank & Crypto Security Bundle](https://digital.enc0re.org/b/OHtze?utm_source=github&utm_medium=readme&utm_campaign=toolkit), $45. 12 personal financial security guides for banking, cards, wallets and scams.
 
+FIRST25: 25% off [CompTIA Security+ SY0-801 Study Guide](https://digital.enc0re.org/b/VWs7T?utm_source=github&utm_medium=readme&utm_campaign=first25) and [CompTIA Security+ (SY0-801) Practice Exam Pack](https://digital.enc0re.org/b/YNvmc?utm_source=github&utm_medium=readme&utm_campaign=first25) until Jan 1, 1:30 AM CT
+
 CompTIA and Security+ are trademarks of CompTIA, Inc. Enc0re Digital is not affiliated with or endorsed by CompTIA.
 
 ## Safety and privacy
