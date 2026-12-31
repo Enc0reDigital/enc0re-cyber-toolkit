@@ -1,16 +1,17 @@
 # Scripts
 
-Two **read-only** diagnostic scripts. They print a report to your terminal, make no changes to your system or DNS, require no paid service, and send no telemetry. Read any script before you run it.
+Three **read-only** diagnostic scripts. They print a report to your terminal, make no changes to your system or DNS, require no paid service, and send no telemetry. Read any script before you run it.
 
 | Script | Purpose | Requires |
 |---|---|---|
 | [`check-email-auth.sh`](check-email-auth.sh) | Checks public SPF, DMARC, MX, and CAA records for a domain, plus DKIM if you supply a selector | `bash`, `dig` |
 | [`linux-baseline-audit.sh`](linux-baseline-audit.sh) | Audits SSH settings, firewall status, automatic updates, listening ports, and world-writable files on a Linux host | `bash`; optional `ss`, `ufw`, `firewall-cmd`, `nft`, `systemctl` |
+| [`pqc-check.sh`](pqc-check.sh) ([guide](pqc-check.md)) | Checks whether HTTPS hosts negotiate hybrid post-quantum key exchange (X25519MLKEM768) over TLS 1.3 | `bash`, OpenSSL 3.5+, `timeout` |
 
 ## Setup
 
 ```bash
-chmod +x check-email-auth.sh linux-baseline-audit.sh
+chmod +x check-email-auth.sh linux-baseline-audit.sh pqc-check.sh
 ```
 
 Install `dig` if needed:

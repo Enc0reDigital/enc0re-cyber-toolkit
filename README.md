@@ -47,12 +47,13 @@ Also free for business owners: [Free Small Business Security Self-Assessment](ht
 
 ## Hardening scripts
 
-Both scripts are **read-only**. They print a report to your terminal, change nothing, and send no telemetry. See [scripts/README.md](scripts/README.md) for usage.
+All scripts are **read-only**. They print a report to your terminal, change nothing, and send no telemetry. See [scripts/README.md](scripts/README.md) for usage.
 
 | Script | What it does |
 |---|---|
 | [`check-email-auth.sh`](scripts/check-email-auth.sh) | Looks up public SPF, DMARC, MX, CAA, and optional DKIM records for a domain you supply, using `dig` |
 | [`linux-baseline-audit.sh`](scripts/linux-baseline-audit.sh) | Reports SSH settings, firewall status, automatic updates, listening ports, and world-writable files on a Linux host |
+| [`pqc-check.sh`](scripts/pqc-check.sh) ([guide](scripts/pqc-check.md)) | Checks whether HTTPS hosts negotiate hybrid post-quantum key exchange (X25519MLKEM768) over TLS 1.3 |
 
 ## CompTIA study labs
 
