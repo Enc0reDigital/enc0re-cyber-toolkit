@@ -32,6 +32,7 @@ Also free for business owners: [Free Small Business Security Self-Assessment](ht
 - [Hardening scripts](#hardening-scripts)
 - [CompTIA study labs](#comptia-study-labs)
 - [Free & full-length guides from Enc0re Digital](#free--full-length-guides-from-enc0re-digital)
+- [Go deeper](#go-deeper)
 - [Safety and privacy](#safety-and-privacy)
 - [Reporting a security issue](#reporting-a-security-issue)
 - [License](#license)
@@ -90,6 +91,17 @@ All guides are on the Enc0re Digital store: **https://digital.enc0re.org**
 | Small Business Network, Firewall & Endpoint Hardening Guide | [digital.enc0re.org/b/V0qJE](https://digital.enc0re.org/b/V0qJE?utm_source=github&utm_medium=readme) |
 | Business: MCP, Tool-Use & Autonomous AI Agent Guardrails Kit (Team License) | [digital.enc0re.org/b/4UmfX](https://digital.enc0re.org/b/4UmfX?utm_source=github&utm_medium=readme) |
 | Business: ISO 27001:2022 ISMS Starter Kit & Statement of Applicability Template | [digital.enc0re.org/b/ho4rS](https://digital.enc0re.org/b/ho4rS?utm_source=github&utm_medium=readme) |
+
+## Go deeper
+
+These free tools cover the basics. When you want the full walkthrough, these paid guides from Enc0re Digital go further. **100% Disabled Combat Veteran-Owned • Veteran-Made.**
+
+- [CompTIA Security+ SY0-801 Study Guide](https://digital.enc0re.org/b/VWs7T?utm_source=github&utm_medium=readme&utm_campaign=toolkit), $14. All five exam domains with a 6-week study plan. *Not affiliated with CompTIA.*
+- [CompTIA Security+ (SY0-801) Practice Exam Pack](https://digital.enc0re.org/b/YNvmc?utm_source=github&utm_medium=readme&utm_campaign=toolkit), $12. 24 original questions plus 3 PBQ scenarios with explanations. *Not affiliated with CompTIA.*
+- [ISO 27001:2022 ISMS Starter Kit & Statement of Applicability Template](https://digital.enc0re.org/b/ho4rS?utm_source=github&utm_medium=readme&utm_campaign=toolkit), $49. Plain-English ISMS starter docs in PDF, Word and Excel.
+- [Bank & Crypto Security Bundle](https://digital.enc0re.org/b/OHtze?utm_source=github&utm_medium=readme&utm_campaign=toolkit), $45. 12 personal financial security guides for banking, cards, wallets and scams.
+
+CompTIA and Security+ are trademarks of CompTIA, Inc. Enc0re Digital is not affiliated with or endorsed by CompTIA.
 
 ## Safety and privacy
 
