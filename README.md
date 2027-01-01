@@ -98,7 +98,8 @@ These free tools cover the basics. When you want the full walkthrough, these pai
 
 - [CompTIA Security+ SY0-801 Study Guide](https://digital.enc0re.org/b/VWs7T?utm_source=github&utm_medium=readme&utm_campaign=toolkit), $14. All five exam domains with a 6-week study plan. *Not affiliated with CompTIA.*
 - [CompTIA Security+ (SY0-801) Practice Exam Pack](https://digital.enc0re.org/b/YNvmc?utm_source=github&utm_medium=readme&utm_campaign=toolkit), $12. 24 original questions plus 3 PBQ scenarios with explanations. *Not affiliated with CompTIA.*
-- [ISO 27001:2022 ISMS Starter Kit & Statement of Applicability Template](https://digital.enc0re.org/b/ho4rS?utm_source=github&utm_medium=readme&utm_campaign=toolkit), $49. Plain-English ISMS starter docs in PDF, Word and Excel.
+- [CompTIA A+ V15 (220-1201 & 220-1202) Core 1 & Core 2 Study Pack](https://digital.enc0re.org/b/ymE21?utm_source=github&utm_medium=readme&utm_campaign=toolkit), $12.99. A 12-page review of both A+ core exams with 5 PBQ drills. *Not affiliated with CompTIA.*
+- [ISO 27001:2022 ISMS Starter Kit & Statement of Applicability Template](https://digital.enc0re.org/b/ho4rS?utm_source=github&utm_medium=readme&utm_campaign=toolkit), $49. Ready-to-edit ISMS starter docs in PDF, Word and Excel.
 - [Bank & Crypto Security Bundle](https://digital.enc0re.org/b/OHtze?utm_source=github&utm_medium=readme&utm_campaign=toolkit), $45. 12 personal financial security guides for banking, cards, wallets and scams.
 
 CompTIA and Security+ are trademarks of CompTIA, Inc. Enc0re Digital is not affiliated with or endorsed by CompTIA.
